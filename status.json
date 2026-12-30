@@ -1,0 +1,11 @@
+{
+  "name": "Asn1Kit",
+  "slug": "asn1kit",
+  "topic": "ASN.1 DER 编解码工具（通用 TLV，不做证书语义）",
+  "stage": "待发布",
+  "progress": 100,
+  "tests_passed": 42,
+  "tests_total": 42,
+  "updated_at": "2026-12-30T14:00:40+08:00",
+  "note": "去重: 本地全部status.json无Asn1Kit且与SslKit区分通用DER, 核对PromptProof/BrailleForge/LogVeil/SpanCalc/PyDeadwood/FlakePeek/ISBNKit无重复; web搜索未见github精确asn1kit仓库命中保留原名。完成: DER编解码/TLV解析/校验/树形转储/CLI, 42测试全过且全新复制目录复跑通过, 三语README+MIT, 未发布"
+}
